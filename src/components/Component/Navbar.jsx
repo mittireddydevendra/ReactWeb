@@ -3,7 +3,7 @@ import React from "react";
 import { FiSearch } from "react-icons/fi";
 import { AiOutlineBell } from "react-icons/ai";
 import { CgProfile } from "react-icons/cg";
-
+import { FcSms } from "react-icons/fc";
 const Navbar = () => {
   return (
     <div className="navbar navbar-expand-lg bg-body-tertiary" style={{ backgroundColor: "" }}>
@@ -63,6 +63,10 @@ const Navbar = () => {
             <div className="nav-link" style={{ cursor: "pointer" }}>
               Features
             </div>
+            {/* Message Box
+            <div className="nav-link" style={{ cursor: "pointer" }}>
+              <FcSms size={22} />
+            </div> */}
 
             {/* Notification */}
             <div

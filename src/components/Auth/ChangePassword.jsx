@@ -8,7 +8,7 @@ const ChangePassword = () => {
         <div>
             Change password
         </div >
-        <div onClick={()=>navigate("/")} className='loginbutton'className="loginbutton">go to login </div>
+        <div onClick={()=>navigate("/")} className='loginbutton'>go to login </div>
         <div onClick={()=>navigate("/ForgetPassword")} className='forgetbutton'>go to forgetpassword</div>
     </div>
   )

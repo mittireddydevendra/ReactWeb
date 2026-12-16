@@ -8,6 +8,7 @@ import {
   FiBriefcase,
   FiMessageCircle
 } from "react-icons/fi";
+import { FcSms } from "react-icons/fc";
 import { useNavigate } from 'react-router-dom';
 
 const Sidebar = () => {
@@ -52,6 +53,11 @@ const Sidebar = () => {
             lable:"Mydetails",
             path:"/v/mydetails/personalInfo",
             icon:<FiUser/>
+        },
+        {
+            lable:"Chat",
+            path:"/v/chat",
+            icon:<FcSms />
         },
            
     ]
