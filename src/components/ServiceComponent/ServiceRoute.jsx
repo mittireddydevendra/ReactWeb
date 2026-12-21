@@ -10,6 +10,7 @@ import Me from './Me/Me'
 import MyFinance from './finances/MyFinance'
 import Navbar from '../Component/Navbar'
 import Org from './Org/Org'
+import Chat from './ChatApp/Chat'
 
 const ServiceRoute = () => {
   return (
@@ -31,6 +32,7 @@ const ServiceRoute = () => {
                     <Route path='user/*' element ={<Me/>}/>
                     <Route path='org/*' element={<Org/>}/>
                     <Route path='finance/*' element={<MyFinance/>}/>
+                    <Route path ='chat/*' element={<Chat/>}/>
                 </Routes>
               </div>
           </div>
